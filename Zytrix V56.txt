@@ -47,7 +47,7 @@ local BOMB_ICON_ID = "134992479691059"
 local BOMB_ICON_TEX = toTex(BOMB_ICON_ID)
 
 local TAB_ICON_IDS = {
-	Combat = "91779487416603",
+	Combat = "74283638796779",
 	Visuals = "116590604972668",
 	["Auto Farm"] = "92417922054847",
 	Movement = "74526519236833",
